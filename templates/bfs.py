@@ -1,3 +1,8 @@
+#このテンプレートは
+#https://github.com/chasoyawarakai/chasoyawarakai.github.io
+#に公開しています
+#コンテスト中にはAIを使っていません!!
+
 from collections import deque
 n,m=map(int,input().split())
 graph=[[]for _ in range(n)]
